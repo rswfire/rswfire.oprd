@@ -949,7 +949,7 @@ export const TIMELINE: TimelineSection[] = [
             },
             {
                 d: "2026-11-17", date: "November 17, 2026", major: true,
-                title: "I turn my attention outward.",
+                title: "“Also I withdrew my ranger assistant application”",
                 body: [
                     "On the day Commissioners Elizabeth Hill, Dave Parulo, Stu Spence, Betty Izumi, Joel Conder, Chane Griggs, and Sara Stephens convene in Newport, at Beverly Beach, I send them ",
                     { t: "my final correspondence on this matter", href: "https://openrecordsoregon.org/record/correspondence/01M7MDBZR8QSE2CAX2DRCJ3X4P/", external: true },
