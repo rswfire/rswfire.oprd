@@ -947,6 +947,17 @@ export const TIMELINE: TimelineSection[] = [
                     ". Oregon’s public bodies expect their practice of the public records law to shield them from the public. That expectation is the root of everything in this archive: what OPRD did at the park, and everything it has not answered for since. An agency that expects to be shielded from the public can exploit volunteer labor and mistreat citizens, and no one answers for it. I built infrastructure to measure that problem. It audits how Oregon’s public bodies practice the public records law, in public, agency against agency against statute. The first audit is already underway across 125 public bodies. Every agency in Oregon will put its practice in writing and be measured against the law. Oregon’s public records officers will answer for the difference together, as a class.",
                 ],
             },
+            {
+                d: "2026-11-17", date: "November 17, 2026", major: true,
+                title: "I turn my attention outward.",
+                body: [
+                    "On the day Commissioners Elizabeth Hill, Dave Parulo, Stu Spence, Betty Izumi, Joel Conder, Chane Griggs, and Sara Stephens convene in Newport, at Beverly Beach, I send them ",
+                    { t: "my final correspondence on this matter", href: "https://openrecordsoregon.org/record/correspondence/01M7MDBZR8QSE2CAX2DRCJ3X4P/", external: true },
+                    ". Beverly Beach is where I was ",
+                    { doc: "01JMJDESFR7QJQMCNHT1N6GYZ4", thread: "oprd", t: "scheduled to be" },
+                    " this same time last year, at the welcome center, and where I planned to return as part of a yearly rotation. The harm is unacknowledged, and the commission is the last body to respond.",
+                ],
+            },
         ],
     },
 ];
