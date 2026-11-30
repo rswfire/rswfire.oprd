@@ -9,6 +9,8 @@
 /docs/
 /node_modules/
 /out/
+# The Android app's pages, made from out/ by scripts/app-copy.mjs.
+/out-app/
 # Made at build from the current version (scripts/current-testimony.mjs).
 /public/testimony-of-robert-samuel-white.pdf
 

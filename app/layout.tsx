@@ -11,6 +11,7 @@ import Header from "@/components/Header";
 import PlayerProvider from "@/components/player/PlayerProvider";
 import DrawerHost from "@/components/system/DrawerHost";
 import DocViewerProvider from "@/components/DocViewerProvider";
+import AppFiles from "@/components/AppFiles";
 import SunlightProvider from "@/components/sunlight/SunlightProvider";
 import PhotoProvider from "@/components/photos/PhotoProvider";
 import PlaceProvider from "@/components/places/PlaceProvider";
@@ -103,6 +104,7 @@ export default function RootLayout({
         </head>
         <body className={openSans.className}>
         <Analytics />
+        <AppFiles />
         <PlayerProvider>
             <DocViewerProvider>
                 <SunlightProvider>
