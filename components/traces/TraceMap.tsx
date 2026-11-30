@@ -17,7 +17,7 @@ import type { TraceRecord } from "@/data/traces";
 
 // Mapbox public token (pk.*): url-restricted, meant to be embedded in the
 // client, the same token the realm ships in its own atlas JS.
-const TOKEN = "pk.eyJ1IjoicnN3ZmlyZSIsImEiOiJjbXBiczhqM2kwMG80MnFvYjlpeXN0bm41In0.N_YgVCCJbrtROb6jlY-0MA";
+const TOKEN = "pk.eyJ1IjoicnN3ZmlyZSIsImEiOiJjbXgyeXRjanIwb294MnlweXV2YXV3cjkyIn0.UVhj83UFfXzRZ2kgXUj9LQ";
 const STYLE = "mapbox/outdoors-v12"; // the realm's map style
 
 export default function TraceMap({ trace }: { trace: TraceRecord }) {
